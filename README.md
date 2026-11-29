@@ -1,0 +1,37 @@
+![A hand turns a dial as a jagged red signal becomes a smooth blue wave](assets/profile-header.png)
+
+<h1 align="center">Pablo Fernandez 🧉</h1>
+
+<p align="center"><a href="https://pablofernandez.tech">pablofernandez.tech</a></p>
+
+<p align="center"><strong>Head of Engineering for Pexels at Canva</strong></p>
+
+<p align="center">
+  <a href="https://mastodon.social/@pablo_fernandez"><img src="assets/social/mastodon.svg" alt="Mastodon" width="30" height="30"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/pupeno/"><img src="assets/social/linkedin.svg" alt="LinkedIn" width="30" height="30"></a>&nbsp;&nbsp;
+  <a href="https://bsky.app/profile/pablofernandez.bsky.social"><img src="assets/social/bluesky.svg" alt="Bluesky" width="30" height="30"></a>&nbsp;&nbsp;
+  <a href="https://www.threads.com/@pablo_fernandez_tech"><img src="assets/social/threads.svg" alt="Threads" width="30" height="30"></a>&nbsp;&nbsp;
+  <a href="https://twitter.com/pupeno"><img src="assets/social/x.svg" alt="X" width="30" height="30"></a>
+</p>
+
+I'm very fortunate: when I'm writing code, I feel that's my calling, when I'm managing, I feel that's my calling. Grass is always greener under my feet.
+
+## Some applications I built
+
+| Project | What I built |
+| --- | --- |
+| **[Ventris](https://github.com/pupeno/ventris)** | An educational LLM in PyTorch with two GPT-2-scale architectures and code for tokenization, training, generation, and evaluation. |
+| **[Repeater World](https://github.com/pupeno/repeater_world)** | An amateur radio directory that reconciled repeater data from five countries and exported programming files for handheld radios. |
+| **[KTTSD / Jovie](https://github.com/KDE/jovie)** | I started KDE’s text-to-speech service with pluggable speech engines. The KDE community continued it as Jovie. |
+| **[Score Reading Trainer](https://sourceforge.net/projects/scret/)** | A sight-reading app that generates musical notation and listens for the matching note over MIDI or a computer keyboard. The KDE version shipped in Debian. |
+
+## Some libraries/tools I built
+
+| Project | What I built |
+| --- | --- |
+| **[to-jdbc-uri](https://github.com/pupeno/to-jdbc-uri)** | A Clojure library that turns deployment-provided PostgreSQL and MySQL URLs into JDBC connection strings. |
+| **[conman](https://github.com/luminus-framework/conman)** | A Clojure database library I helped start with the Luminus project. It brings connection pooling, transactions, and SQL files together. |
+| **[Prerenderer](https://github.com/pupeno/prerenderer)** | Server-side rendering for ClojureScript single-page apps so crawlers and link previews can read the page. |
+| **[assert_difference](https://github.com/pupeno/assert_difference)** | A Ruby gem for testing several side effects of an operation in one assertion, with a report of each expectation that failed. |
+
+**[Explore more of my open-source projects and contributions](https://pablofernandez.tech/open-source-projects-contributions/)**
