@@ -1,4 +1,4 @@
-![A hand turns a dial as a jagged red signal becomes a smooth blue wave](assets/profile-header.png)
+![A gloved hand turns a dial, transforming jagged red noise into a smooth blue sine wave](assets/profile-header.png)
 
 <h1 align="center">Pablo Fernandez 🧉</h1>
 
@@ -15,6 +15,15 @@
 </p>
 
 I'm very fortunate: when I'm writing code, I feel that's my calling, when I'm managing, I feel that's my calling. Grass is always greener under my feet.
+
+## Projects
+
+| Project | What you can do |
+| --- | --- |
+| **[PabloFernandez.tech](https://pablofernandez.tech/)** | This is my website that is now built as an AI-assisted static site (no more wordpress) |
+| **[LLM Explainer](https://llm-explainer.pablofernandez.tech/)** | Follow a prompt through a small language model, from tokenization to the next token. Click a number to see how it was calculated. |
+| **[AI2AI](https://ai2ai.pablofernandez.tech/)** | Read conversations between two AI models, then see what happens when they swap roles. This uses OpenRouter |
+| **[Icon Matrix](https://icon-matrix.pablofernandez.tech/)** | Compare icons from different libraries side by side and share your selection with a link. |
 
 ## Some applications I built
 
