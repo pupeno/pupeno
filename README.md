@@ -16,16 +16,9 @@
 
 I'm very fortunate: when I'm writing code, I feel that's my calling, when I'm managing, I feel that's my calling. Grass is always greener under my feet.
 
-## Projects
+## Open source
 
-| Project | What you can do |
-| --- | --- |
-| **[PabloFernandez.tech](https://pablofernandez.tech/)** | This is my website that is now built as an AI-assisted static site (no more wordpress) |
-| **[LLM Explainer](https://llm-explainer.pablofernandez.tech/)** | Follow a prompt through a small language model, from tokenization to the next token. Click a number to see how it was calculated. |
-| **[AI2AI](https://ai2ai.pablofernandez.tech/)** | Read conversations between two AI models, then see what happens when they swap roles. This uses OpenRouter |
-| **[Icon Matrix](https://icon-matrix.pablofernandez.tech/)** | Compare icons from different libraries side by side and share your selection with a link. |
-
-## Some applications I built
+### Applications
 
 | Project | What I built |
 | --- | --- |
@@ -34,7 +27,7 @@ I'm very fortunate: when I'm writing code, I feel that's my calling, when I'm ma
 | **[KTTSD / Jovie](https://github.com/KDE/jovie)** | I started KDE’s text-to-speech service with pluggable speech engines. The KDE community continued it as Jovie. |
 | **[Score Reading Trainer](https://sourceforge.net/projects/scret/)** | A sight-reading app that generates musical notation and listens for the matching note over MIDI or a computer keyboard. The KDE version shipped in Debian. |
 
-## Some libraries/tools I built
+### Libraries and tools
 
 | Project | What I built |
 | --- | --- |
@@ -44,3 +37,12 @@ I'm very fortunate: when I'm writing code, I feel that's my calling, when I'm ma
 | **[assert_difference](https://github.com/pupeno/assert_difference)** | A Ruby gem for testing several side effects of an operation in one assertion, with a report of each expectation that failed. |
 
 **[Explore more of my open-source projects and contributions](https://pablofernandez.tech/open-source-projects-contributions/)**
+
+## Other projects
+
+| Project | What you can do |
+| --- | --- |
+| **[LLM Explainer](https://llm-explainer.pablofernandez.tech/)** | Follow a prompt through a small language model, from tokenization to the next token. Click a number to see how it was calculated. |
+| **[AI2AI](https://ai2ai.pablofernandez.tech/)** | Read conversations between two AI models, then see what happens when they swap roles. This uses OpenRouter |
+| **[Icon Matrix](https://icon-matrix.pablofernandez.tech/)** | Compare icons from different libraries side by side and share your selection with a link. |
+| **[PabloFernandez.tech](https://pablofernandez.tech/)** | This is my website that is now built as an AI-assisted static site (no more wordpress) |
