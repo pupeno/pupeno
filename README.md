@@ -18,7 +18,7 @@ I'm very fortunate: when I'm writing code, I feel that's my calling, when I'm ma
 
 ## Open source
 
-### Applications
+### Some of my projects
 
 | Project | What I built |
 | --- | --- |
