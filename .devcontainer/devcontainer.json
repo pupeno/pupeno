@@ -15,8 +15,8 @@
     "runArgs": [
         // Give each checkout a distinct Docker container name based on its folder.
         "--name", "${localWorkspaceFolderBasename}_devcontainer-dev-1",
-        // Make the project recognizable in shell prompts and logs.
-        "--hostname", "pupeno"
+        // Identify each checkout by its folder name in shell prompts and logs.
+        "--hostname", "${localWorkspaceFolderBasename}"
     ],
 
     // Run both the container and its development tools as the same non-root user.
